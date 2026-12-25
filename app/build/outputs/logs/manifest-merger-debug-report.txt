@@ -1,0 +1,169 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:1:1-49:12
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:1:1-49:12
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:1:1-49:12
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:1:1-49:12
+MERGED from [com.github.Dimezis:BlurView:version-4.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/5d55fbdae2e3c066cab5e721c9e05e37/transformed/BlurView-version-4.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/c0a7cd25d1b6712e33a306844291bca0/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/762d18bdc8ac4abeb51830fc7cc6d2a5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/1b7fea5af35424e647e6362448943819/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/d4bad099c8e90e397f912e4ecfeeec32/transformed/versionedparcelable-1.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/b33fcacb9a636acc74f01415264bb0f8/transformed/lifecycle-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/f3bafc65845cd6d5a97248851f668b01/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/ea845eed4983014fc29e1f0f7c8cbe68/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/0b42e0bd061ee0bafcba6cbda7d7dd00/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/4ea433645f9327b21680ca7e117919d6/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/2df2b82f02b85ed4c2e2e3ec837e1ac2/transformed/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/87bb79e705055f212264f731cb1ad410/transformed/core-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/831db5d1d0b0b9431e048378fd2d156d/transformed/lifecycle-viewmodel-2.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:2:5-76
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:2:22-73
+uses-permission#android.permission.INTERNET
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:3:22-64
+uses-permission#android.permission.SET_WALLPAPER
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:4:5-72
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:4:22-69
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:5:5-7:38
+	android:maxSdkVersion
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:7:9-35
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:6:9-64
+uses-permission#android.permission.PACKAGE_USAGE_STATS
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:8:5-78
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:8:22-75
+uses-permission#android.permission.KILL_BACKGROUND_PROCESSES
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:9:5-84
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:9:22-81
+queries
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:11:5-16:15
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:12:9-15:18
+action#android.intent.action.MAIN
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:13:13-65
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:13:21-62
+category#android.intent.category.LAUNCHER
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:14:13-73
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:14:23-70
+application
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:18:5-48:19
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:18:5-48:19
+MERGED from [com.github.Dimezis:BlurView:version-4.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/5d55fbdae2e3c066cab5e721c9e05e37/transformed/BlurView-version-4.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.github.Dimezis:BlurView:version-4.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/5d55fbdae2e3c066cab5e721c9e05e37/transformed/BlurView-version-4.0.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:22:5-89
+MERGED from [androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:22:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/d4bad099c8e90e397f912e4ecfeeec32/transformed/versionedparcelable-1.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/d4bad099c8e90e397f912e4ecfeeec32/transformed/versionedparcelable-1.0.0/AndroidManifest.xml:22:5-23:19
+	android:extractNativeLibs
+		INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:22:18-86
+	android:label
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:19:9-29
+	android:theme
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:20:9-40
+activity#com.tabletdesktop.MainActivity
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:21:9-41:20
+	android:launchMode
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:25:13-44
+	android:exported
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:24:13-36
+	android:configChanges
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:23:13-93
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:22:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.DEFAULT+category:name:android.intent.category.HOME
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:26:13-30:29
+category#android.intent.category.HOME
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:28:17-73
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:28:27-70
+category#android.intent.category.DEFAULT
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:17-76
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:27-73
+intent-filter#action:name:android.intent.action.SEND+category:name:android.intent.category.DEFAULT+data:mimeType:*/*
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:31:13-35:29
+	android:label
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:31:28-59
+action#android.intent.action.SEND
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:32:17-69
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:32:25-66
+data
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:34:17-48
+	android:mimeType
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:34:23-45
+intent-filter#action:name:android.intent.action.SEND_MULTIPLE+category:name:android.intent.category.DEFAULT+data:mimeType:*/*
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:36:13-40:29
+	android:label
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:36:28-59
+action#android.intent.action.SEND_MULTIPLE
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:37:17-78
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:37:25-75
+provider#com.tabletdesktop.DeskFileProvider
+ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:43:9-47:50
+	android:grantUriPermissions
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:47:13-47
+	android:authorities
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:45:13-65
+	android:exported
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:46:13-37
+	android:name
+		ADDED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:44:13-45
+uses-sdk
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+MERGED from [com.github.Dimezis:BlurView:version-4.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/5d55fbdae2e3c066cab5e721c9e05e37/transformed/BlurView-version-4.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.github.Dimezis:BlurView:version-4.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/5d55fbdae2e3c066cab5e721c9e05e37/transformed/BlurView-version-4.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/c0a7cd25d1b6712e33a306844291bca0/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/c0a7cd25d1b6712e33a306844291bca0/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/762d18bdc8ac4abeb51830fc7cc6d2a5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/762d18bdc8ac4abeb51830fc7cc6d2a5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/1b7fea5af35424e647e6362448943819/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/1b7fea5af35424e647e6362448943819/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/d4bad099c8e90e397f912e4ecfeeec32/transformed/versionedparcelable-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/d4bad099c8e90e397f912e4ecfeeec32/transformed/versionedparcelable-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/b33fcacb9a636acc74f01415264bb0f8/transformed/lifecycle-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/b33fcacb9a636acc74f01415264bb0f8/transformed/lifecycle-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/f3bafc65845cd6d5a97248851f668b01/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/f3bafc65845cd6d5a97248851f668b01/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/ea845eed4983014fc29e1f0f7c8cbe68/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/ea845eed4983014fc29e1f0f7c8cbe68/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/0b42e0bd061ee0bafcba6cbda7d7dd00/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/0b42e0bd061ee0bafcba6cbda7d7dd00/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/4ea433645f9327b21680ca7e117919d6/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/4ea433645f9327b21680ca7e117919d6/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/2df2b82f02b85ed4c2e2e3ec837e1ac2/transformed/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/2df2b82f02b85ed4c2e2e3ec837e1ac2/transformed/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/87bb79e705055f212264f731cb1ad410/transformed/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/87bb79e705055f212264f731cb1ad410/transformed/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/831db5d1d0b0b9431e048378fd2d156d/transformed/lifecycle-viewmodel-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/831db5d1d0b0b9431e048378fd2d156d/transformed/lifecycle-viewmodel-2.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml

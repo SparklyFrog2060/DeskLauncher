@@ -1,0 +1,124 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tabletdesktop"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="32" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+11-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:2:5-76
+11-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:2:22-73
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:3:5-67
+12-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:3:22-64
+13    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+13-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:4:5-72
+13-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:4:22-69
+14    <uses-permission
+14-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:5:5-7:38
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:6:9-64
+16        android:maxSdkVersion="32" />
+16-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:7:9-35
+17    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+17-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:8:5-78
+17-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:8:22-75
+18    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+18-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:9:5-84
+18-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:9:22-81
+19
+20    <queries>
+20-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:11:5-16:15
+21        <intent>
+21-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:12:9-15:18
+22            <action android:name="android.intent.action.MAIN" />
+22-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:13:13-65
+22-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:13:21-62
+23
+24            <category android:name="android.intent.category.LAUNCHER" />
+24-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:14:13-73
+24-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:14:23-70
+25        </intent>
+26    </queries>
+27
+28    <application
+28-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:18:5-48:19
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.0.0] /Users/filipocytko/.gradle/caches/8.9/transforms/765cc8fd91d81511b0aa8908db920b62/transformed/core-1.0.0/AndroidManifest.xml:22:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:label="Desk"
+32-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:19:9-29
+33        android:theme="@style/AppTheme" >
+33-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:20:9-40
+34        <activity
+34-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:21:9-41:20
+35            android:name="com.tabletdesktop.MainActivity"
+35-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:22:13-41
+36            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden"
+36-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:23:13-93
+37            android:exported="true"
+37-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:24:13-36
+38            android:launchMode="singleTask" >
+38-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:25:13-44
+39            <intent-filter>
+39-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:26:13-30:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:13:13-65
+40-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:13:21-62
+41
+42                <category android:name="android.intent.category.HOME" />
+42-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:28:17-73
+42-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:28:27-70
+43                <category android:name="android.intent.category.DEFAULT" />
+43-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:17-76
+43-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:27-73
+44            </intent-filter>
+45            <intent-filter android:label="Dodaj na pulpit" >
+45-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:31:13-35:29
+45-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:31:28-59
+46                <action android:name="android.intent.action.SEND" />
+46-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:32:17-69
+46-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:32:25-66
+47
+48                <category android:name="android.intent.category.DEFAULT" />
+48-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:17-76
+48-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:27-73
+49
+50                <data android:mimeType="*/*" />
+50-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:34:17-48
+50-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:34:23-45
+51            </intent-filter>
+52            <intent-filter android:label="Dodaj na pulpit" >
+52-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:36:13-40:29
+52-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:36:28-59
+53                <action android:name="android.intent.action.SEND_MULTIPLE" />
+53-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:37:17-78
+53-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:37:25-75
+54
+55                <category android:name="android.intent.category.DEFAULT" />
+55-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:17-76
+55-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:29:27-73
+56
+57                <data android:mimeType="*/*" />
+57-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:34:17-48
+57-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:34:23-45
+58            </intent-filter>
+59        </activity>
+60
+61        <provider
+61-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:43:9-47:50
+62            android:name="com.tabletdesktop.DeskFileProvider"
+62-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:44:13-45
+63            android:authorities="com.tabletdesktop.fileprovider"
+63-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:45:13-65
+64            android:exported="false"
+64-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:46:13-37
+65            android:grantUriPermissions="true" />
+65-->/Users/filipocytko/Desktop/Projekty/tabletPC/app/src/main/AndroidManifest.xml:47:13-47
+66    </application>
+67
+68</manifest>

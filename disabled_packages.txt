@@ -1,0 +1,10 @@
+# Packages removed for user 0; restore_bloat.sh reinstalls these.
+com.huawei.himovie.overseas
+com.huawei.music
+com.huawei.hwread.dz
+com.huawei.videoeditor
+com.huawei.fastapp
+com.huawei.gameassistant
+com.huawei.game.kitserver
+com.huawei.browserhomepage
+com.huawei.phoneservice

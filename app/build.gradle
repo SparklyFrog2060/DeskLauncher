@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tabletdesktop'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.tabletdesktop'
+        minSdk 26
+        targetSdk 32
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.github.Dimezis:BlurView:version-4.0.0'
+    implementation 'androidx.dynamicanimation:dynamicanimation:1.0.0'
+}
